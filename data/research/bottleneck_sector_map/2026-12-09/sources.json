@@ -1,0 +1,182 @@
+{
+  "as_of": "2026-12-09",
+  "status": "RESEARCH_CANDIDATE_NOT_GOVERNED_EVIDENCE",
+  "access_mode_note": "All entries were read through web search summaries on 2026-12-09. No raw response bytes or hashes were captured; content_hash is null and every value stays TO_VERIFY against the primary document.",
+  "used_by": [
+    "docs/research/supply_chain/bottleneck_sector_map_2026-12.md",
+    "docs/research/supply_chain/market_valuation_view_2026-12.md"
+  ],
+  "sources": [
+    {
+      "id": "BSM-SKH-3Q26",
+      "layer": "L4",
+      "role": "company_release",
+      "url": "https://news.skhynix.com/en/q3-2026-business-results/",
+      "published": "2026-10-28",
+      "claim_used": "3Q26 revenue/operating profit, HBM4 mainstream from Q4, shortage expected through 2030",
+      "content_hash": null
+    },
+    {
+      "id": "BSM-TF-PACKAGING",
+      "layer": "L2/L3/L3b",
+      "role": "industry_research_press",
+      "url": "https://www.trendforce.com/presscenter/news/20260430-13028.html",
+      "published": "2026-04-30",
+      "claim_used": "CoWoS and 3nm tightness, spread to equipment and substrates, TSMC +60% CoWoS by 2027, slight easing 2027",
+      "content_hash": null
+    },
+    {
+      "id": "BSM-FUSION-COWOS",
+      "layer": "L3",
+      "role": "trade_blog_estimate",
+      "url": "https://www.fusionww.com/insights/inside-the-ai-bottleneck-cowos-hbm-and-2-3nm-capacity-constraints-through-2027",
+      "published": null,
+      "claim_used": "CoWoS supply-demand gap estimates",
+      "content_hash": null
+    },
+    {
+      "id": "BSM-SILICONANALYSTS-HBM4",
+      "layer": "L3/L4",
+      "role": "analyst_estimate_with_correction",
+      "url": "https://siliconanalysts.com/analysis/hbm4-market-share-race-2026",
+      "published": null,
+      "claim_used": "HBM4 share estimates; correction dated 2026-10-04",
+      "content_hash": null
+    },
+    {
+      "id": "BSM-TECHTIMES-RUBIN",
+      "layer": "L1/L4",
+      "role": "news_report",
+      "url": "https://www.techtimes.com/articles/317855/20260605/nvidia-vera-rubin-hbm4-jensen-huang-confirms-all-three-suppliers-production-q3-ship.htm",
+      "published": "2026-06-05",
+      "claim_used": "Three HBM4 suppliers qualified for Vera Rubin",
+      "content_hash": null
+    },
+    {
+      "id": "BSM-YAHOO-HBM4-SHARE",
+      "layer": "L4",
+      "role": "news_report_analyst_estimate",
+      "url": "https://finance.yahoo.com/sectors/technology/articles/nvidia-certifies-samsung-sk-hynix-133001560.html",
+      "published": null,
+      "claim_used": "Analyst share estimate SK 60-70%, Samsung 25-30%",
+      "content_hash": null
+    },
+    {
+      "id": "BSM-AIEXPERT-RUBIN",
+      "layer": "L1",
+      "role": "news_report",
+      "url": "https://aiexpert.news/en/ticker/nvidia-triple-qualifies-hbm4-suppliers-sk-hynix-samsung-micron-all-production-re",
+      "published": null,
+      "claim_used": "Vera Rubin full production June, first shipments Q3 2026",
+      "content_hash": null
+    },
+    {
+      "id": "BSM-TF-DRAM-Q4",
+      "layer": "L4b",
+      "role": "secondary_report_of_trendforce",
+      "url": "https://en.coinotag.com/trendforce-2026-q4-dram-contract-prices-up-10-15",
+      "published": null,
+      "claim_used": "Q4 2026 conventional DRAM +10-15%",
+      "content_hash": null
+    },
+    {
+      "id": "BSM-NAND-2027",
+      "layer": "L4c",
+      "role": "secondary_report_of_trendforce",
+      "url": "https://cryptobriefing.com/trendforce-nand-contract-prices-drop-2027/",
+      "published": null,
+      "claim_used": "NAND -20-25% by Q4 2027, bit supply +25-30%",
+      "content_hash": null
+    },
+    {
+      "id": "BSM-MEM-TRACKER-DEC",
+      "layer": "L4b/L4c",
+      "role": "aggregator",
+      "url": "https://blockwest.co/research/memory-shortage-tracker-dram-nand-prices-micron-sandisk-december-2026/",
+      "published": "2026-12",
+      "claim_used": "Q4 NAND forecast cut to +8-13%, Q1 2027 -0-5%, DRAM 2027 base/bear cases",
+      "content_hash": null
+    },
+    {
+      "id": "BSM-CAPEX-2027",
+      "layer": "L0",
+      "role": "analyst_compilation",
+      "url": "https://www.yieldtheory.app/research/hyperscaler-capex-2027-forecast",
+      "published": null,
+      "claim_used": "2026 capex ranges, 2027 directional guidance, consensus ~$934.5B",
+      "content_hash": null
+    },
+    {
+      "id": "BSM-FOOL-CAPEX-DEBATE",
+      "layer": "L0",
+      "role": "news_commentary",
+      "url": "https://www.fool.com/investing/2026/12/02/this-chart-highlights-the-biggest-debate-about-hyperscalers-right-now/",
+      "published": "2026-12-02",
+      "claim_used": "Capex vs free cash flow debate",
+      "content_hash": null
+    },
+    {
+      "id": "BSM-ERock-S1",
+      "layer": "L7",
+      "role": "sec_filing_third_party_issuer",
+      "url": "https://www.sec.gov/Archives/edgar/data/0002110029/000119312526265898/d12401d424b4.htm",
+      "published": "2026",
+      "claim_used": "DC build 2-3 years vs grid/generation 4-8 years",
+      "content_hash": null
+    },
+    {
+      "id": "BSM-POWER-ATLAS",
+      "layer": "L7",
+      "role": "aggregator",
+      "url": "https://datacentersx.com/datacenter-bottleneck-atlas.html",
+      "published": null,
+      "claim_used": "Turbine backlog, transformer lead time ranges, interconnection queue",
+      "content_hash": null
+    },
+    {
+      "id": "BSM-YOLE-OPTICS",
+      "layer": "L6",
+      "role": "industry_research_opinion",
+      "url": "https://www.yolegroup.com/strategy-insights/opinion-optical-transceivers-at-the-chokepoint-of-ai-growth-and-supply-chain-constraints/",
+      "published": null,
+      "claim_used": "Laser bottleneck persists through CPO transition",
+      "content_hash": null
+    },
+    {
+      "id": "BSM-TOMS-INP",
+      "layer": "L6",
+      "role": "news_report_ceo_claim",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/lumentum-ceo-says-the-indium-phosphide-shortage-will-become-worse-than-memory",
+      "published": null,
+      "claim_used": "Lumentum CEO view; NVIDIA $2B each to Coherent and Lumentum",
+      "content_hash": null
+    },
+    {
+      "id": "BSM-COMSOC-OPTICS",
+      "layer": "L6",
+      "role": "trade_blog",
+      "url": "https://techblog.comsoc.org/2026/08/14/impact-of-optical-component-shortages-bottlenecks-explained-hyperscalers-capex/",
+      "published": "2026-08-14",
+      "claim_used": "LightCounting demand exceeds supply ~30%",
+      "content_hash": null
+    },
+    {
+      "id": "BSM-CXMT-HBM",
+      "layer": "policy",
+      "role": "news_report_conflicting",
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/2607/31/news068_2.html",
+      "published": "2026-07-31",
+      "claim_used": "CXMT HBM wafer input estimates; restriction status conflicting across reports",
+      "content_hash": null
+    },
+    {
+      "id": "BSM-ARTIFACT-20261207",
+      "layer": "all",
+      "role": "user_owned_knowledge_graph_report",
+      "url": "https://claude.ai/artifact/LpuWS4HZskdSMuBGjyMz7m",
+      "published": "2026-12-07",
+      "claim_used": "Korea semi inventory/shipment ratio, Nov exports, HBM share (Counterpoint), ABF film, GE Vernova 122GW, Hanmi TC bonder, Ga/Ge pause to 2027-01-27, 1-month prices to 2026-12-04; each claim cites its own primary source inside the artifact",
+      "content_hash": null
+    }
+  ]
+}
